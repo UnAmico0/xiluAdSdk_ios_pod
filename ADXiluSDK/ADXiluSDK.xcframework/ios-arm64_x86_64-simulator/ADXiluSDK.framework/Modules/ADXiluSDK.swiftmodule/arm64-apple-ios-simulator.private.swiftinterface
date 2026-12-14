@@ -837,6 +837,7 @@ extension BaiduMobAdSDK.BaiduMobAdRewardVideo : ADXiluSDK.ADXiluLoadProtocol {
   @objc public var appId: Swift.String? {
     get
   }
+  @objc public var hotSplashAdPosId: Swift.String?
   @objc public var isDebugMode: Swift.Bool {
     get
   }

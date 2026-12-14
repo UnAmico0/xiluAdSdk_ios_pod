@@ -813,6 +813,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) ADXiluSDKMan
 @property (nonatomic) BOOL isInitialized;
 /// 应用ID
 @property (nonatomic, readonly, copy) NSString * _Nullable appId;
+@property (nonatomic, copy) NSString * _Nullable hotSplashAdPosId;
 /// 调试模式
 @property (nonatomic, readonly) BOOL isDebugMode;
 @property (nonatomic, readonly) BOOL isUseSDKAudioSessionSetting;
@@ -1768,6 +1769,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) ADXiluSDKMan
 @property (nonatomic) BOOL isInitialized;
 /// 应用ID
 @property (nonatomic, readonly, copy) NSString * _Nullable appId;
+@property (nonatomic, copy) NSString * _Nullable hotSplashAdPosId;
 /// 调试模式
 @property (nonatomic, readonly) BOOL isDebugMode;
 @property (nonatomic, readonly) BOOL isUseSDKAudioSessionSetting;

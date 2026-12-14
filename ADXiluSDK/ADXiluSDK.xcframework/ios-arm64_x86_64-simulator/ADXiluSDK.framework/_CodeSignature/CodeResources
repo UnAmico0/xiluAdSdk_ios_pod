@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/ADXiluSDK-Swift.h</key>
 		<data>
-		gOxv1i0xZCEon8l4/BvKJwhEQDA=
+		4vmD/32a9I8MZLige7IkvJNq/lA=
 		</data>
 		<key>Headers/ADXiluSDK-umbrella.h</key>
 		<data>
@@ -22,19 +22,19 @@
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		hsLaEHy8yRukmoR605Zo12X6wRQ=
+		W8f+vSycsZMjG9wg7Su60aVZK10=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		Vx0U1JmIULjL89whhrKgzLbRxSg=
+		K/b4hiMbi2ERNMz+pzHvK2xUFhs=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		I9XO5Hjygh6leOCsDRfQ9h5YfQg=
+		4L0SVqDn+lkoyd1hPYFtf/HnbD8=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		nuXtSX4vpc+f6YUOsOredr03zKQ=
+		Y1fpGsKkDSmTubPTsmib7igoWWM=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		nuXtSX4vpc+f6YUOsOredr03zKQ=
+		Y1fpGsKkDSmTubPTsmib7igoWWM=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		AMsMaqjQ5TdB050nS2+MZicGvvo=
+		XSKdf5VtZs+4Vgu3bdR6ffbliAQ=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		I9XO5Hjygh6leOCsDRfQ9h5YfQg=
+		4L0SVqDn+lkoyd1hPYFtf/HnbD8=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		X9Ft5VhP2eeDslLujFLYzarVdZc=
+		lH+NbPlKA3Bm5/a3t8rrg/lCpus=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		X9Ft5VhP2eeDslLujFLYzarVdZc=
+		lH+NbPlKA3Bm5/a3t8rrg/lCpus=
 		</data>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+yD5SdfoKVEEMcBVjEY+xZgd7SI=
+		FNH1mPK12Ua4L8TRupXRL1vQbdI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -79,7 +79,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dvXD+3TVBpVY9jzReiKoX/EcmUiaswCxd30bYtnkR+4=
+			l+6d7iiRGTSsSZCz70iVyu1F+rZ2qEmUbTJj811i7+w=
 			</data>
 		</dict>
 		<key>Headers/ADXiluSDK-umbrella.h</key>
@@ -100,28 +100,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bgSDNKWg6cELqoOwmFkJrihBJ79UflMIfDZyLvUZfxY=
+			TCxUaKHH6fEC1ZAGvUnwuSOz2u/lfv/xBl8HFY7NvBY=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aDm/8eE/oemnXppir55/vfGzCnrfUBM7I8gn2mHPknc=
+			PDRz99fB88kdktMKvVoc3r1hxgrwycr/oEQexJnZB50=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hiAhlY7XTId1JrTLeAFV8SVIvyefWa0nHKL01QZK4vA=
+			xeHUNlh0Zs9oaMRR4d84hsV/2nmqFhgqdgFdFSo2glA=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K0T/I0GQQ7b8YWD1uGI4Rfig5w3gyLxit+vX5TRdJYo=
+			v1fNqz8re9xuOmYqLZQ7kk9tbEasee1UKjg6X10jUo0=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -135,28 +135,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K0T/I0GQQ7b8YWD1uGI4Rfig5w3gyLxit+vX5TRdJYo=
+			v1fNqz8re9xuOmYqLZQ7kk9tbEasee1UKjg6X10jUo0=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x3YUaBdhHqbu0qfSwrW6n/jiS3kkRk+EbG0tocNcjF4=
+			YFFSEzYL4Ya1lAO14OrPQclM1INFkJIUNNlhncDZLC4=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hiAhlY7XTId1JrTLeAFV8SVIvyefWa0nHKL01QZK4vA=
+			xeHUNlh0Zs9oaMRR4d84hsV/2nmqFhgqdgFdFSo2glA=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ciBJ6rPOPvSGlaFKkIeKChDXpT/KIb+1h5mpO1U5l7c=
+			2MKuZnn2evNq2qQKymZhD2ncblgKf7i2X0kb8khF4bc=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -170,14 +170,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ciBJ6rPOPvSGlaFKkIeKChDXpT/KIb+1h5mpO1U5l7c=
+			2MKuZnn2evNq2qQKymZhD2ncblgKf7i2X0kb8khF4bc=
 			</data>
 		</dict>
 		<key>Modules/ADXiluSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yZLSqjhJN6kv1uofb3751z0DzHFd7r/k0+UGlf4exwY=
+			blun3auzEEqk61eujlu0g/30LJF8Pix0r6UhT2XCLkM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
