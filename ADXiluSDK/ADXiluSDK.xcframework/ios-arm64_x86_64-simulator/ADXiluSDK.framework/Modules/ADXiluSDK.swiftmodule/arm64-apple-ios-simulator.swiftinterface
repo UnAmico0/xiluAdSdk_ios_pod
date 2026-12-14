@@ -711,8 +711,6 @@ extension BaiduMobAdSDK.BaiduMobAdExpressInterstitial : ADXiluSDK.ADXiluLoadProt
   @objc override public func loadAd()
   @objc public func p_release()
   @objc deinit
-  public func notifyKSNativeAdExposure(view: UIKit.UIView)
-  public func notifyKSNativeAdClose(view: UIKit.UIView)
   public func notifyBaiduAdExposure(view: UIKit.UIView)
   public func notifyBaiduAdClose(view: UIKit.UIView)
 }
